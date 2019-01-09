@@ -26,7 +26,7 @@ the sum of weights of all the edges the node is connected to
 
 * power laws are of the form 
 
-![equation](http://latex.codecogs.com/gif.latex?\alpha\beta^{x})
-* they decay exponentially
+![equation](http://latex.codecogs.com/gif.latex?\alpha x^{\beta})
+* they decay exponentially when beta is negative
 * they are lines if plotted in log-log coordinates
 * [Zipf's ](https://en.wikipedia.org/wiki/Zipf%27s_law), [Pareto's](https://en.wikipedia.org/wiki/Pareto_principle), and [Benford's](https://en.wikipedia.org/wiki/Benford%27s_law) all are power laws
