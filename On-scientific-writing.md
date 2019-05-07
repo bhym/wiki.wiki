@@ -1,0 +1,98 @@
+The whole structure of an article is governed by the results.
+Plan tables and figures in advances
+
+# USEFUL QUESTIONS IN JUDGING THE QUALITY:
+
+* Is the contribution:
+  * new?
+  * significant?
+  * suitable for publication?
+* Does the paper conform to the targeted journal?
+* Is the experimental design good?
+* Are the investigations adequate?
+* Is the statistic consistently used?
+* Are the methods thoroughly described?
+* Is the problem well contextualized and stated?
+* Are the results well interpreted?
+* Is the language appropriate in quality?
+* Are the figures and tables clear?
+* Are the conclusions supported by data?
+* Is the bibliography up-to-date?
+
+# TITLE
+* it works as an attractor for the paper
+* it contains:
+  *  the main point of the paper
+  *  the most important keywords
+  *  the type of study
+  *  no abbreviations
+* is clear and unambiguous
+* is concise
+* no redundancy
+* avoids uninformative openings
+
+# ABSTRACT
+* self-explanatory
+* reflect the title
+* no literature
+* display simple language
+* one single paragraph
+* contains short sentences
+* one sentence = one thought
+* It is divided in five sections:
+  * rationale/background information
+  * objectives
+  * methods
+  * results
+  * conclusions
+* tenses:
+  * rationale: present tense for general statements, present perfect tense for background information
+  * objectives: present tense
+  * methods: past tense
+  * results: past tense
+  * conclusion: present tense, and future for predictions.
+
+# INTRODUCTION -- WHY?
+*  it is concise (500-600 words), with few references
+*  begins with a broad focus to stimulate readers' interest
+*  the second part gives background information and previous work
+  * you should emphasize weakness of existing work, and/or voids in knowledge
+* the end clearly presents the objectives of the research
+  * you should tell how you solve weakness, or fill the void
+
+# M&M -- HOW?
+* Shows how results were obtained
+* procedures are ordered chronologically or by type
+* uses sub-heading if needed
+* tables can be used to describe materials
+* references may be substitute with long procedures
+* uses the third person
+
+# RESULTS --  WHAT DID YOU FIND?
+* crystal clarity
+* only description, no interpretation
+* every result has a correspondence with a method in M&M
+* no repetition of every datum
+
+# DISCUSSION -- WHAT IS THE MEANING?
+* Outlines the importance of your findings in the "bigger picture"
+
+
+# CONCLUSION
+
+
+# WORKING WITH REFEREES
+    *  fast response
+    *  Address all comments
+    *  short responses
+    *  explain points
+    *  use references when contraddicting
+
+# Graph or table?
+when concentrating on:
+* individual values: table
+* overall behaviour: graph
+
+when precise values:
+* are important:   table
+* are unimportant: graph
