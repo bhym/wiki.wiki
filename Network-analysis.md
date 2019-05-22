@@ -11,6 +11,8 @@
 * a **sparse** graph is a graph where a big part of the nodes are connected to the remaining portion
 * a **Laplacian Matrix** is the matrix representation of the graph
 
+![](https://www.frontiersin.org/files/Articles/446469/fenvs-07-00059-HTML/image_m/fenvs-07-00059-t001.jpg)
+(_from [this paper](https://www.frontiersin.org/articles/10.3389/fenvs.2019.00059/full)_)
 
 ## Node properties
 ### Dead leaf
