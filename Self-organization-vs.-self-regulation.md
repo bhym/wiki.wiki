@@ -1,0 +1,1 @@
+Whereas self-organization evolves over longer times and is mediated primarily by positive feedback, the much more rapid phenomenon of self-regulation involves mostly negative feedback responses by the system.
