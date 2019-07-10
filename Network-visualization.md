@@ -3,7 +3,7 @@
 Force-directed methods define an objective function which maps each graph layout into a number in *R*+ representing the energy of the layout.
 This function is defined in such a way that low energies correspond to layouts in which adjacent nodes are near some pre-specified distance from each other, and in which non-adjacent nodes are well-spaced. A layout for a graph is then calculated by finding a minimum of this objective function.
 
-## Kamada-Kawai Method
+## [Kamada-Kawai Method](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.387.7401&rep=rep1&type=pdf)
 
 Imagine that the n vertices in an on-screen graph are connected by _springs_. The graph becomes a dynamical system that tries to reach a minimum-energy  state, where springs are, as much as possible, not stretched or compressed overmuch from their ``relaxed-state length''. The cost function to be minimized is
 <p align="center">
