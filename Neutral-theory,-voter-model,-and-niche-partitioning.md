@@ -1,7 +1,9 @@
-# To be determined
-complexity-stability paradox
-stability-complexity theorem  (May?)
+#Complexity-Stability paradox
+In 1972, Robert May showed that randomly generated food webs decreased in stability as they increased in complexity.
 
+#Intermediate disturbance hypothesis
+Diversity is higher when there is a not-too-high amount of disturbance in the ecosystem
+(see [this](https://www.jstor.org/stable/3546874?origin=crossref&seq=1#page_scan_tab_contents))
 
 #Niche partitioning
 competing species need to interact differently with the environment to coexist
