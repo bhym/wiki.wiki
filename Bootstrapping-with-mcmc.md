@@ -1,6 +1,6 @@
 (_from [these supmats](https://science.sciencemag.org/content/suppl/2012/10/25/science.1224836.DC1)_)
 
-We used a Monte Carlo approach such that for each thermal tolerance curve having n data points, we simulated _n_ new data points, drawn from a normal distribution such that:
+We used a Monte Carlo approach such that for each thermal tolerance curve having _n_ data points, we simulated _n_ new data points, drawn from a normal distribution such that:
 * the mean of the distribution corresponds to the value of our fit at each of the original experimental temperatures, given the coefficients previously estimated for the original curve
 * the standard deviation of the distribution, &#x3C3;, was obtained by adjusting the original maximum likelihood estimate, &#x3C3 (the cap is not showing because markdown), to account for uncertainty in its estimation:
 
