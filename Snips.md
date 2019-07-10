@@ -1,0 +1,1 @@
+Akaike weights capture the relative likelihood of a model, given the data and set of competing models under consideration.
