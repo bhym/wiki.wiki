@@ -1,3 +1,7 @@
+# Metabolic theory 
+the hypothesis that temperature exerts a key control on metabolic rates and thus promotes speciation and increased species richness in warm tropical areas through time
+(see [this](https://doi.org/10.1890%2F03-9000))
+
 # Complexity-Stability paradox
 In 1972, Robert May showed that randomly generated food webs decreased in stability as they increased in complexity.
 (see [this](https://www.imsc.res.in/~sitabhra/research/ecology/foodwebs.htm))
