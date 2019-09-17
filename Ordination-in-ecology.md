@@ -13,3 +13,19 @@ Always try multiple methods to visualize data
 * Uses variance explained as diagnostic
 
 Both nMDS and PCoA work with any type of distance (*for comparison, PCA uses Euclidean distance*), and nMDS is better than PCoA to show gradients in data
+
+***
+
+## Transformations
+
+### Hellinger
+
+The Hellinger transformation is defined as
+
+<p align="center">
+ <img src="http://latex.codecogs.com/png.latex?y%27%3D%5Csqrt%7B%5Cfrac%7By_%7Bij%7D%7D%7By_%7Bi.%7D%7D%7D">
+</p>
+
+where _j_ indexes the species, _i_ the site/sample, and _i._ is the row sum for the i_th_ sample (mind the dot)
+
+It reduces the effect of species with high abundances and gives low weights to variables with low counts and many zeros. . If you have a large number of taxa applying the Hellinger transformation (or just the square root to already proportional abundance data) to be an improvement over and above just analyzing the % (or proportional) abundance data.
