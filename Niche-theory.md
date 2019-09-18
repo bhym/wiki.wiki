@@ -7,7 +7,7 @@ niche as the joint specification of requirements of resources that permit positi
 ## View 2 (Jackson & Overpeck [JO])
 niche as subset of environmental conditions under which populations of a species have positive growth rates. These environmental dimensions mostly characterize climatic or other physical factors
 
-###Variable used
+### Variable used
 1. **bionomic** resources or other dynamically linked requirements
 2. **scenopoetic** relatively static conditions
 
