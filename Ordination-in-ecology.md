@@ -29,3 +29,14 @@ The Hellinger transformation is defined as
 where _j_ indexes the species, _i_ the site/sample, and _i._ is the row sum for the i_th_ sample (mind the dot)
 
 It reduces the effect of species with high abundances and gives low weights to variables with low counts and many zeros. . If you have a large number of taxa applying the Hellinger transformation (or just the square root to already proportional abundance data) to be an improvement over and above just analyzing the % (or proportional) abundance data.
+
+## CCA
+CCA wants unimodal distribution
+CCA wants standardized data
+
+Before doing a CCA, the heterogeneity in community composition must be teste4d with a DCA
+
+Inertia(first axis) >4 the distribution is expected to be unimodal.
+Inertia(first axis) <3 you should use a RDA.
+Inertia(first axis) >4 CCA and RDA should give similar results.
+
