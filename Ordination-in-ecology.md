@@ -33,9 +33,9 @@ It reduces the effect of species with high abundances and gives low weights to v
 ***
 ## Distances
 
-* variables with high abundance and few zeros be treated equally to those with low abundance and many zeros
- e.g bray curtis
 
+ ### bray curtis
+  This measure treats differences between high and low variable values equally.
 
 * variables with high abundance and few zeros contribute more to (dis)similarity measures
   e.g Hellinger
