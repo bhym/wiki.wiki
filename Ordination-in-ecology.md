@@ -31,7 +31,16 @@ where _j_ indexes the species, _i_ the site/sample, and _i._ is the row sum for 
 It reduces the effect of species with high abundances and gives low weights to variables with low counts and many zeros. . If you have a large number of taxa applying the Hellinger transformation (or just the square root to already proportional abundance data) to be an improvement over and above just analyzing the % (or proportional) abundance data.
 
 ***
+## Distances
 
+* variables with high abundance and few zeros be treated equally to those with low abundance and many zeros
+ e.g bray curtis
+
+
+* variables with high abundance and few zeros contribute more to (dis)similarity measures
+  e.g Hellinger
+
+***
 ## RDA
 
 The length of the first axis *in SD units) refers to the heterogeneity or homogeneity of the dataset, and can be used to decide wheter data should be analised by linear (<3SD) or unimodal (>4SD) ordination methods
