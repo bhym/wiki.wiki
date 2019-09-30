@@ -1,3 +1,21 @@
+# On style
+
+* Dashes should emphasize the clauses you consider most important --without using bold or italics-- and not only for defining terms;
+* (Parents can present clauses more quietly and gently than commas);
+* Do not lean on semicolons as a crutch to join loosely linked ideas;
+* Only use an adjective if it's relevant;
+* Don't over-elaborate;
+*  Try to avoid jargon, buzzwords or overly technical language;
+* Don’t use the same word repeatedly — it’s boring. (f**k);
+* Keep sentences short, simply constructed and direct;
+* Minimize clauses, compound sentences and transition words -- such as 'however' or 'thus';
+* A single sentence can be a paragraph;
+* Limit each paragraph to a single message;
+* Use minimalism to achieve clarity;
+* Decide on your paper's theme and two or three points you want every reader to remember.
+* 
+
+
 The whole structure of an article is governed by the results.
 Plan tables and figures in advances
 
