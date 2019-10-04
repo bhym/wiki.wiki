@@ -24,7 +24,9 @@ competing species need to interact differently with the environment to coexist
 most evolutionary changes at the molecular level are the result of random genetic drift acting on neutral alleles
 (see [this](https://www.jstor.org/stable/24965339))
 
-### Voter model 
+# Voter model 
 * start with a community of N individuals belonging to S species. At every time stem, a randomly selected individual dies, and the corresponding resources are freed up
 * Voter model (ecological): p(v) same species, p(1-v) other species.
 
+# Spandrel
+A feature that appears to carry a signal for selection, but which actually arises due to assembly constraints. An important feature of a spandrel is that it reflects the historical processes shaping the system
