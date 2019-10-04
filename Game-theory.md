@@ -1,4 +1,5 @@
 # payoff matrix
+In game theory, a payoff matrix is a table in which strategies of one player are listed in rows and those of the other player in columns and the cells show payoffs to each player such that the payoff of the row player is listed first.
 
 # Nash equilibrium
 A game is said to be in a Nash equilibrium if there is no gain in changing strategy, i.e. p(Po_1) ≤ p(Po_2) 
