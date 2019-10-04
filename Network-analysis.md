@@ -96,4 +96,8 @@ for (i in 1:length(louv)){
     vs = (membership(louv)==i)
     result = c(result,community.significance.test(g,vs))
 }
-```z
+```
+
+# Network Spandrel 
+Any network property that emerges as a by-product of how species join the community and not as a result of selective forces that determine survival and abundance.
+Non-random patterns may be associated to spandrels (e.g. during to the community assembly process) or to selection.Random patterns may also be associated to spandrels (e.g. immigration).  
