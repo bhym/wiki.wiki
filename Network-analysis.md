@@ -96,4 +96,4 @@ for (i in 1:length(louv)){
     vs = (membership(louv)==i)
     result = c(result,community.significance.test(g,vs))
 }
-```
+```z
