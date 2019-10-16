@@ -12,7 +12,8 @@ Always try multiple methods to visualize data
 * unaffected by double zeros
 * Uses variance explained as diagnostic
 
-Both nMDS and PCoA work with any type of distance (*for comparison, PCA uses Euclidean distance*), and nMDS is better than PCoA to show gradients in data
+Both nMDS and PCoA work with any type of distance (*for comparison, PCA uses Euclidean distance*), and nMDS is better than PCoA to show gradients in data;
+PCoA is less computationally intensive than nMDS.
 
 ***
 
