@@ -1,0 +1,1 @@
+**Anthropic** (pertaining to mankind or humans) vs **Anthropogenic** (having its origin in the influence of human activity of nature
