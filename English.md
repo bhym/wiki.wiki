@@ -2,4 +2,4 @@
 
 2. **Assembly** (a set of pieces that work together in unison as a mechanism or device) vs. **Assemblage** (a collection of things which have been gathered together or assembled)
 
-3. **Economic** (related to trade, industry or money) vs **Economical** (not using a lot of money**
+3. **Economic** (related to trade, industry or money) vs **Economical** (not using a lot of money)
