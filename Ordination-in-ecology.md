@@ -45,7 +45,7 @@ This could be useful if we are not interested in changes of absolute species abu
 ***
 ## RDA
 
-The length of the first axis *in SD units) refers to the heterogeneity or homogeneity of the dataset, and can be used to decide wheter data should be analised by linear (<3SD) or unimodal (>4SD) ordination methods
+The length of the first axis (in SD units) refers to the heterogeneity or homogeneity of the dataset, and can be used to decide wheter data should be analised by linear (<3SD) or unimodal (>4SD) ordination methods
 
 ## CCA
 
