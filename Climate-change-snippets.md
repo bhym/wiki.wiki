@@ -1,0 +1,1 @@
+The big debate in climate science right now isn’t whether or not climate change is occurring—or whether human activity is the main cause. The big debate is about scale: How much change will there be, over how long a time frame, and how large (or small) will be the follow-on effects.
