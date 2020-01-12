@@ -4,4 +4,14 @@ Risk management is not about discerning the optimal response to the most likely 
 
 We have imperfect geologic records. We have imperfect computer models, which reflect our imperfect understanding of climate dynamics.
 
-Paris 2015: limit global warming to no more than 2C above pre-industrial levels.
+Paris 2015: limit global warming to no more than 2C (worst case! should be 1.5) above preindustrial levels.
+
+350ppm: In 2008 Hansen et al determined that 350oppm is the absolute maximum safe level of CO2
+
+12 years: The IPCC found (in 2018) that warming of 1.5C could be locked i nas soon as 2030
+
+The world needs to cut its emissions to zero by 2050 at the latest. To be on pace for that, and getting 1.5 (at 50% chance), we'll need to cut emissions in half by 2030
+
+Green new deal: a policy vision that aims to achieve steep emissions reductions through social and economic changes.
+
+Indigenous people have for  centuries effectively managed more than 80% of the world's biodiversity
