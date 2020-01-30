@@ -42,13 +42,10 @@ This could be useful if we are not interested in changes of absolute species abu
 * variables with high abundance and few zeros contribute more to (dis)similarity measures
   e.g Hellinger
 
-
- ### Gower
-  Gower distance uses Manhattan for calculating distance between continuous datapoints and Dice for calculating dsitance between categorical datapoints
 ***
 ## RDA
 
-The length of the first axis (in SD units) refers to the heterogeneity or homogeneity of the dataset, and can be used to decide wheter data should be analised by linear (<3SD) or unimodal (>4SD) ordination methods
+The length of the first axis *in SD units) refers to the heterogeneity or homogeneity of the dataset, and can be used to decide wheter data should be analised by linear (<3SD) or unimodal (>4SD) ordination methods
 
 ## CCA
 
