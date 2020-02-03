@@ -11,6 +11,7 @@ Always try multiple methods to visualize data
 * PCoA uses direct distances and linear mapping
 * unaffected by double zeros
 * Uses variance explained as diagnostic
+* vegan:rda(x) base::prcomp(x) base::princomp(x) vegan::cmdscale(dist(x,method=euclidean)) metaMDS(x, dist="euclidean") all does the same exact thing! (rda, prcomp, cmdscale(dist...)) is inverted w/respect to (metaMDS and princomp)
 
 Both nMDS and PCoA work with any type of distance (*for comparison, PCA uses Euclidean distance*), and nMDS is better than PCoA to show gradients in data;
 PCoA is less computationally intensive than nMDS.
