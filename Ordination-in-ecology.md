@@ -1,11 +1,17 @@
 Always try multiple methods to visualize data
 
+### ordisurf
+
+relates the unconstrained community ordination analysis to supplementary variables by fitting GAM-based smooth surfaces for continuous variables onto ordination using thin plate splines with cross-validatory selection of smoothness.
+
+
 
 ### nMDS (nonmetric MultiDimensionalScaling)
 * nMDS use ranks distance and non-linear mapping
 * unaffected by double zeros
 * uses stress values as diagnostic (the lower, the better)
 * If stress is bigger than 0.2, data are not well explained in 2D
+* If the stressplot's fit line shoots right up at the maximum observed dissimilarity, you may need to turn on 'noshare' argumenti in metaMDS to trigger step across dissimilarities
 
 ### PCoA (Principal Coordinates Analysis)
 * PCoA uses direct distances and linear mapping
@@ -33,24 +39,36 @@ where _j_ indexes the species, _i_ the site/sample, and _i._ is the row sum for 
 It reduces the effect of species with high abundances and gives low weights to variables with low counts and many zeros. . If you have a large number of taxa applying the Hellinger transformation (or just the square root to already proportional abundance data) to be an improvement over and above just analyzing the % (or proportional) abundance data.
 This could be useful if we are not interested in changes of absolute species abundances, but relative abundances. E.g. if species A has abundance 30 in sample 1 and 20 in sample 2, and species B has abundance 3 in sample 1 and 2 in sample 2, the absolute change is 10 for species A and 1 for species B, but relative change is the same for both. 
 
+This transformation is dedicated to be used with euclidean distance
+
+After Hellinger standardization (site profiles), joint absences (double zeros) are ignored in PCA and RDA since Hellinger distance is an asymmetric measure of resemblance (see Legendre and Gallagher 2001, Oecologia).
+
+the "natural" distance choice for Hellinger trasformed data is Euclidean
+
+
 ***
 ## Distances
 
 
  ### bray curtis
   This measure treats differences between high and low variable values equally.
+  BC distance will be non-zero if two communities differ insize, even if the relative abundance sis the same.
+You either rarefy, or (in extremis) calculate distance from relative abundance (in this case BC is == to manhattan)
 
-* variables with high abundance and few zeros contribute more to (dis)similarity measures
-  e.g Hellinger
+* variables with high abundance and few zeros contribute more to (dis)similarity measures e.g Hellinger
+
 
 ***
 ## RDA
 
 The length of the first axis *in SD units) refers to the heterogeneity or homogeneity of the dataset, and can be used to decide wheter data should be analised by linear (<3SD) or unimodal (>4SD) ordination methods
+is not that much sensitive to rare (unfrequent) species, contrary to CCA
+dbRDA on Bray-Curtis dissimilarity matrix is an acceptable alternative to RDA on Hellinger-transformed data.
 
 ## CCA
 
 CCA wants unimodal distribution
 CCA wants standardized data
+CCA is based on a double standardisation of sites and species and is known to give high weight to rare species: if you are not primarily interested by the indication of these speces, CCA is not interesting
 
 Before doing a CCA, the heterogeneity in community composition must be tested with a DCA
