@@ -12,6 +12,11 @@ relates the unconstrained community ordination analysis to supplementary variabl
 * uses stress values as diagnostic (the lower, the better)
 * If stress is bigger than 0.2, data are not well explained in 2D
 * If the stressplot's fit line shoots right up at the maximum observed dissimilarity, you may need to turn on 'noshare' argumenti in metaMDS to trigger step across dissimilarities
+* It is possible to get correlation ofr a species wit the axes of NMDS, but you shouldn't dot this for MDS since there the orientation of axes ir random and axes do not have a special meaning.
+
+
+> m <- metaMDS(data);  cor(data, scores(m, dis="si"))
+
 
 ### PCoA (Principal Coordinates Analysis)
 * PCoA uses direct distances and linear mapping
