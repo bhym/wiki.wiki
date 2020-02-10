@@ -1,0 +1,1 @@
+Amazon is also a critical buffer against climate change. It absorbs about 20 to 25 per cent of the 2.4 billion metric tons of carbon that forests remove from the atmosphere every year. The entire Amazon stores nearly 100 billion metric tons of carbon
