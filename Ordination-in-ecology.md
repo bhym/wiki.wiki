@@ -14,8 +14,9 @@ relates the unconstrained community ordination analysis to supplementary variabl
 * If the stressplot's fit line shoots right up at the maximum observed dissimilarity, you may need to turn on 'noshare' argumenti in metaMDS to trigger step across dissimilarities
 * It is possible to get correlation ofr a species wit the axes of NMDS, but you shouldn't dot this for MDS since there the orientation of axes ir random and axes do not have a special meaning.
 
-
 > m <- metaMDS(data);  cor(data, scores(m, dis="si"))
+
+* the WA scores are expanded to have the same variance as the site scores (see argument expand in ?wascores). Argument shrink in scores.metaMDS method allows you to undo this expansion.
 
 
 ### PCoA (Principal Coordinates Analysis)
