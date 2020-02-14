@@ -4,7 +4,7 @@ Risk management is not about discerning the optimal response to the most likely 
 
 We have imperfect geologic records. We have imperfect computer models, which reflect our imperfect understanding of climate dynamics.
 
-Paris 2015: limit global warming to no more than 2C (worst case! should be 1.5) above preindustrial levels.
+Paris 2015: limit global warming to no more than 2C (worst case! should be 1.5) above preindustrial levels, and increase efforts towards net-zero emissions every 5Y
 
 350ppm: In 2008 Hansen et al determined that 350oppm is the absolute maximum safe level of CO2
 
@@ -15,3 +15,5 @@ The world needs to cut its emissions to zero by 2050 at the latest. To be on pac
 Green new deal: a policy vision that aims to achieve steep emissions reductions through social and economic changes.
 
 Indigenous people have for  centuries effectively managed more than 80% of the world's biodiversity
+
+Amazon is also a critical buffer against climate change. It absorbs about 20 to 25 per cent of the 2.4 billion metric tons of carbon that forests remove from the atmosphere every year. The entire Amazon stores nearly 100 billion metric tons of carbon
