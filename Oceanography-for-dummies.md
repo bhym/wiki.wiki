@@ -1,3 +1,6 @@
+Ocean Heat Transport (OHT) into the Barents Sea has been, and is at present (2018), a major source of internal Arctic winter sea ice variability and predictability.
+Warm Atlantic water gradually spreads downstream from the Barents Sea and father into the Arctic Ocean, leading to a reduced sea ice cover ans substantial changes in sea ice thickness. Internal OHT variability is associated with both upstream ocean circulation changes, including Atlantic Meridional Overturning Circulation, and large-scale atmospheric circulation anomalies reminiscent of the Arctic Oscillation.([source](https://doi.org/10.1175/JCLI-D-18-0750.1))
+
 Cyclonic is clockwise in the northern hemisphere and anti-clockwise in the southern hemisphere.
 Anticyclonic is the other way round
 
