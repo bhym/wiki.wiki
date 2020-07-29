@@ -18,9 +18,16 @@
 ### Dead leaf
 node with in-degree equals to zero and out-degree different from zero
 * removing dead leaves from a graphs is called ``pruning''
-### Degree (a.k.a. centrality)
-how many edges the node is connected to
-* often graph have power-law properties, (see Scale-freeness)
+### Degree 
+#### Centrality
+the most connected node
+* _how many edges the node is connected to_
+#### Closeness
+who can propagate information quickest
+* _inverse of the sum of the path lengths from a note to each other note_
+#### Betweenness 
+who is most important in maintaining connection throughout the network
+* _number of times a node is on the shortest pat between any other pair of nodes._
 ### Neighbors
 all nodes directly connected to a specific node
 ### Isolate 
@@ -36,6 +43,7 @@ A network is said to be
 * **bimodal** (or **bipartite**) if it has two types of nodes
 * **multi-modal** if it has more than two types of nodes
 
+* often graph have power-law properties, (see Scale-freeness)
 
 ## Small-worldness
 A graph is said to be small-world if most of its nodes are not neighbours of one another, but the neighbours of any of them are likely to be neighbours of each other, and most nodes can be reached from every other node by a small number of hops or steps. 
