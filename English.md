@@ -5,3 +5,17 @@
 3. **Economic** (related to trade, industry or money) vs **Economical** (not using a lot of money)
 
 4. **Dr** gets a full stop if American, no full stop otherwise. The same for all abbreviations which include the first and last letters of a single word. In Italian, the full stop is mandatory!
+
+***
+
+* **Thus**      adverb      "in this manner" "in this way".
+* **So**        conjunction "in this manner".
+* **Hence**     adverb,     "based on this fact".                      (for future actions) It cannot join two independent clauses. 
+* **Therefore** adverb      "as logical consequence" "for this reason" (for past actions)
+
+***
+
+* **Also**        used for addition.
+* **furthermore** used for addition when advancing an argument. 
+* **moreover**    used for addition, when advancing argument, indicating that the added reason is a different kind than previous
+* **besides**     either negates the entire argument, or add an extra reinforcement for it 
