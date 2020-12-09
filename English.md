@@ -1,10 +1,14 @@
-1. **Anthropic** (pertaining to mankind or humans) vs **Anthropogenic** (having its origin in the influence of human activity of nature)
+* **Anthropic** (pertaining to mankind or humans) vs **Anthropogenic** (having its origin in the influence of human activity of nature)
 
-2. **Assembly** (a set of pieces that work together in unison as a mechanism or device) vs. **Assemblage** (a collection of things which have been gathered together or assembled)
+* **Assembly** (a set of pieces that work together in unison as a mechanism or device) vs. **Assemblage** (a collection of things which have been gathered together or assembled)
 
-3. **Economic** (related to trade, industry or money) vs **Economical** (not using a lot of money)
+* **Economic** (related to trade, industry or money) vs **Economical** (not using a lot of money)
 
-4. **Dr** gets a full stop if American, no full stop otherwise. The same for all abbreviations which include the first and last letters of a single word. In Italian, the full stop is mandatory!
+* **Either** is used for comparison of two **or more** things, **but only two** if it is used as *adjective* or *pronoun*
+
+* **limit** (eternal imposition, measurable) vs **limitation** (incapability to achieve due to a limit, abstract)
+
+* **Dr** gets a full stop if American, no full stop otherwise. The same for all abbreviations which include the first and last letters of a single word. In Italian, the full stop is mandatory!
 
 ***
 
@@ -19,3 +23,5 @@
 * **furthermore** used for addition when advancing an argument. 
 * **moreover**    used for addition, when advancing argument, indicating that the added reason is a different kind than previous
 * **besides**     either negates the entire argument, or add an extra reinforcement for it 
+
+***
