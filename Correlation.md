@@ -1,12 +1,14 @@
 # __Pearson product-moment correlation coefficient__ (_r_) 
 
+[R psychologist interactive page](https://rpsychologist.com/correlation/)
+
 _r_ predicts by how much y will change upon the change in x --- in standard deviation units, not in the original units. That is, when x changes by 1SD, y change is _r_ * s_y,  so that the predicted y value will be
 
 ![alt](http://latex.codecogs.com/png.latex?\inline&space;\bg_black&space;m_{y}&space;&plus;&space;r&space;s_{y}&space;)
 
 To overcome the problem of covariance being dependent on the measurement scale, hence we standardize measures (i.e. scaling covariance by the product of standard deviations)
 
-r_{x,y} = r_{y,x}
+* ![ale](http://latex.codecogs.com/png.latex?\inline&space;\bg_black&space;r_{x,y}&space;=&space;r_{y,x})
 
 * adding/subtracting a constant to one or both variables  does not change _r_
 * multiplying both variables  by a constant does not change _r_
