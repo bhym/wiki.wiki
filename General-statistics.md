@@ -20,7 +20,7 @@ The P_value of a test is the chance of getting a big test statistics ---  assumi
 
 # Coefficient of determination (R**2)
 
-![](https://latex.codecogs.com/png.latex?\inline&space;\dpi{110}&space;R^{2}&space;=&space;r^{2})
+![](http://latex.codecogs.com/png.latex?\inline&space;\dpi{110}&space;\bg_black&space;R^{2}&space;=&space;r^{2})
 
 It measures the amount of variability in one variable thtat is shared by the other variable
 When variables are correlated, they share a certain proportion of their variance (__explained variance__)
