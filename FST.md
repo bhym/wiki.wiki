@@ -6,7 +6,7 @@ Limits of Wright:
 * two alleles
 * infinitely large sub-populations
 
-Nei [2,3] showed that gene diversity of the total population can be partitioned into its components: intra-subopopulational and inter-subpopulational gene diversities, where gene diversity is defined s the heterozygosity (frequency of heterozygotes) expected under HW equilibrium. His framework has been devised for large number of loci among a finite number of sub-populations, also relaxing the selection/migration constraint.
+Nei [2,3] showed that gene diversity of the total population can be partitioned into its components: intra-subopopulational and inter-subpopulational gene diversities, where gene diversity is defined as the heterozygosity (frequency of heterozygotes) expected under HW equilibrium. His framework has been devised for large number of loci among a finite number of sub-populations, also relaxing the selection/migration constraint.
 For Nei, given a biallelic locus in N sub-populations, we have
 
 ![](https://latex.codecogs.com/png.latex?{\color{white}&space;F_{\text{ST}}&space;=&space;\frac{\overline{p^{2}}-\bar{p}^{2}}{\bar{p}(1-\bar{p})}&space;=&space;1-\frac{\bar{p}-\overline{p^{2}}}{\bar{p}-\bar{p}^{2}}})
@@ -33,6 +33,10 @@ If the sub-populations all contribute equally to the total population
 
 ![](https://latex.codecogs.com/png.latex?{\color{white}&space;H_{S}&space;=&space;\frac{1}{N}\sum_{i}H_{S{i}}&space;})
 
+This again agrees with the usual definition of FST where the numerator is var(_p_), since
+
+![](https://latex.codecogs.com/png.latex?{\color{white}&space;\begin{align*}&space;H_{T}-H_{S}&=1-\sum_{k}\overline{p_{k}}^{2}-\frac{1}{N}\sum_{i}\left(1-\sum_{k}p_{ik}^2\right)\\\\&space;&=1-\sum_{k}\overline{p_{k}}^{2}-\frac{1}{N}\sum_{i}1&plus;\frac{1}{N}\sum_{i}\sum_{k}p_{ik}^2\\\\&space;&=1-\sum_{k}\overline{p_{k}}^{2}-\frac{1}{N}N&plus;\frac{1}{N}\sum_{i}\sum_{k}p_{ik}^2\\\\&space;&=1-\sum_{k}\overline{p_{k}}^{2}-1&plus;\sum_{k}\frac{1}{N}\sum_{i}p_{ik}^2\\\\&space;&=-\sum_{k}\overline{p_{k}}^{2}&plus;\sum_{k}\overline{p_{k}^2}\\\\&space;&=\sum_{k}\overline{p_{k}^2}-\sum_{k}\overline{p_{k}}^{2}\\\\&space;&=\sum_{k}\overline{p_{k}^2}-\overline{p_{k}}^{2}\\\\&space;&=\sum_{k}var(p_{k})&space;\end{align}&space;})
+
 FST always lies between 0 and 1, and is zero if and only if ![](https://latex.codecogs.com/png.latex?\inline&space;{\color{white}&space;H_{T}&space;=&space;H_{S}}). FST increases as the genetic differentiation between the various sub-populations increases, and the theoretical maximum of 1 is reached if and only if each sub-population is entirely monomorphic (and homozygous).
 
 ***
@@ -55,3 +59,4 @@ Nei's FST formula can be simplified for pairwise comparison (i.e. calculation be
 ![](https://latex.codecogs.com/png.latex?{\color{white}&space;\begin{align*}H_{T}-H_{S}&=\left(1-\frac{1}{4}\sum_{k}(p_{1k}&plus;p_{2k})^{2}\right)-\left(1-\frac{1}{2}\sum_{k}(p_{1k}^{2}&plus;p_{2k}^{2})\right)\\\\&=-\frac{1}{4}\sum_{k}(p_{1k}&plus;p_{2k})^{2}&space;&plus;\frac{1}{2}\sum_{k}(p_{1k}^{2}&plus;p_{2k}^{2})\\\\&=\frac{1}{4}\left[-\sum_{k}(p_{1k}&plus;p_{2k})^{2}&plus;2\sum_{k}(p_{1k}^{2}&plus;p_{2k}^{2})\right]\\\\&=\frac{1}{4}\sum_{k}\left[-(p_{1k}&plus;p_{2k})^{2}&plus;2(p_{1k}^{2}&plus;p_{2k}^{2})\right]\\\\&=\frac{1}{4}\sum_{k}\left[2p_{1k}^{2}&plus;2p_{2k}^{2}-(p_{1k}&plus;p_{2k})^{2}\right]\\\\&=\frac{1}{4}\sum_{k}\left[2p_{1k}^{2}&plus;2p_{2k}^{2}-(p_{1k}^{2}&plus;2p_{1k}p_{2k}&plus;p_{2k}^{2})\right]\\\\&=\frac{1}{4}\sum_{k}\left[2p_{1k}^{2}&plus;2p_{2k}^{2}-p_{1k}^{2}-2p_{1k}p_{2k}-p_{2k}^{2}\right]\\\\&=\frac{1}{4}\sum_{k}\left[p_{1k}^{2}-2p_{1k}p_{2k}&plus;p_{2k}^{2}\right]\\\\&=\frac{1}{4}\sum_{k}(p_{1k}-p_{2k})^{2}\end{align}})
 
 ![](https://latex.codecogs.com/png.latex?{\color{white}&space;\begin{align*}F_{ST}&=\frac{H_{T}-H_{S}}{H_{T}}=\frac{\frac{1}{4}\sum_{k}(p_{1k}-p_{2k})^{2}}{1-\frac{1}{4}\sum_{k}(p_{1k}&plus;p_{2k})^{2}}=\frac{\frac{1}{4}\sum_{k}(p_{1k}-p_{2k})^{2}}{\frac{4-\sum_{k}(p_{1k}&plus;p_{2k})^{2}}{4}}=\frac{\frac{1}{4}\sum_{k}(p_{1k}-p_{2k})^{2}}{\frac{1}{4}(4-\sum_{k}(p_{1k}&plus;p_{2k})^{2})}\\\\&=\frac{\sum_{k}(p_{1k}-p_{2k})^{2}}{4-\sum_{k}(p_{1k}&plus;p_{2k})^{2}}\end{align}})
+
