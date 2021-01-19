@@ -49,7 +49,7 @@ A network is said to be
 A graph is said to be small-world if most of its nodes are not neighbours of one another, but the neighbours of any of them are likely to be neighbours of each other, and most nodes can be reached from every other node by a small number of hops or steps. 
 
 ## Scale-freeness
-A graph is said to be scale-free if the fraction p(k) of nodes with k connections with other nodes decreases polynomially with k, that is ![equation](http://latex.codecogs.com/gif.latex?p(k)\sim%20k-\gamma%2c\gamma>0). In other words, the degree's distribution follows a power law, which means that the fraction of nodes with a huge number of edges is not negligible. [Scale-free graphs are ultra-small worlds](http://havlin.biu.ac.il/Publications.php?keyword=Scale-free+networks+are+ultrasmall++&year=*&match=all)
+A graph is said to be scale-free if the fraction p(k) of nodes with k connections with other nodes decreases polynomially with k, that is ![equation](http://latex.codecogs.com/png.latex?\bg_white;p(k)\sim%20k-\gamma%2c\gamma>0). In other words, the degree's distribution follows a power law, which means that the fraction of nodes with a huge number of edges is not negligible. [Scale-free graphs are ultra-small worlds](http://havlin.biu.ac.il/Publications.php?keyword=Scale-free+networks+are+ultrasmall++&year=*&match=all)
 
 ## Irreducible graphs
 A graph is said to be **irreducible** if for any node _i_ we can reach any other node _j_ through a path of oriented links such that the link weight is positive.
