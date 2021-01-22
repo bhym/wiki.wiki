@@ -25,3 +25,8 @@
 * **besides**     either negates the entire argument, or add an extra reinforcement for it 
 
 ***
+
+* **due to** adjective, after name
+* **because of** adverb, after verb
+ 
+***
