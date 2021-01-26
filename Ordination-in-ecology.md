@@ -12,13 +12,13 @@ relates the unconstrained community ordination analysis to supplementary variabl
 * uses stress values as diagnostic (the lower, the better)
 * If stress is bigger than 0.2, data are not well explained in 2D
 * If the stressplot's fit line shoots right up at the maximum observed dissimilarity, you may need to turn on 'noshare' argumenti in metaMDS to trigger step across dissimilarities
-* It is possible to get correlation ofr a species wit the axes of NMDS, but you shouldn't dot this for MDS since there the orientation of axes ir random and axes do not have a special meaning.
+* It is possible to get correlation of a species wit the axes of NMDS, but you shouldn't dot this for MDS since the orientation of axes is random and axes do not have a special meaning.
 
 > m <- metaMDS(data);  cor(data, scores(m, dis="si"))
 
 * the WA scores are expanded to have the same variance as the site scores (see argument expand in ?wascores). Argument shrink in scores.metaMDS method allows you to undo this expansion.
 
-* you cannot  consider species as vectors, as that implies directionality or increasing abundance and there is no reason to assume that the abundance of a given taxon will increase linearly or even monotonically in a given direction across the nMDS plot. The species score computed as the  weighted average of the site scores, is an optima (of nMDS site scores) and thus abundance declines as one moves away from the point. So in this  sense, you display the species scores in the same manner as on a CA or CCA plot, as a point, instead of the vector in PCA/RDA. However, the decline in CA is uniform in any direction (fitted not actual abundance), i.e. in 2-D the species score is the point at the top of a 2-D bell-shaped surface as this is the implied response model in CA. With nMDS there is no reason to assume this is the case.
+* you cannot  consider species as vectors, as that implies directionality or increasing abundance and there is no reason to assume that the abundance of a given taxon will increase linearly or even monotonically in a given direction across the nMDS plot. The species score computed as the weighted average of the site scores, is an optima (of nMDS site scores) and thus abundance declines as one moves away from the point. So in this  sense, you display the species scores in the same manner as on a CA or CCA plot, as a point, instead of the vector in PCA/RDA. However, the decline in CA is uniform in any direction (fitted not actual abundance), i.e. in 2-D the species score is the point at the top of a 2-D bell-shaped surface as this is the implied response model in CA. With nMDS there is no reason to assume this is the case.
 
 ### PCoA (Principal Coordinates Analysis)
 * PCoA uses direct distances and linear mapping
