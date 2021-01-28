@@ -1,0 +1,8 @@
+# [Feynman, The value of science](https://calteches.library.caltech.edu/1575/1/Science.pdf)
+* I believe that a scientist looking at non-scientific problem is just as dumb as the next guy --- and when he talks about a non-scientific matter, he will sound as naive as anyone untrained in the matter.
+*  There is a Buddhist proverb going: "To every man is given the key to the gates of heaven; the same key opens the gates of hell" [...] In spite of the fact that science could produce enormous horror in the world,  it is of value because it can produce something.
+* Another value of science is the fun called intellectual enjoyment which some people get from reading and learning and thinking about it, and which others get from working in it.
+* With more knowledge comes deeper, more wonderful mystery, luring one on to penetrate deeper still.
+* Hardly anyone can understand the importance of an idea, it is so remarkable. Except that, possibly, some children catch on. And when a child catches on to an idea like that, we have a scientist. [...] It's too late for them to get the spirit when they are in our university [...]
+* Our freedom to doubt was born of a struggle against authority in the early days of science.
+* Our responsibility is to do what we can, learn what we can, improve the solution and pass them on. [...] It is our responsibility as scientist [...]  to proclaim the value of this freedom [of thought], to teach how doubt is not to be feared but welcomed and discussed, and to demand this freedom as our duty to all coming generations.
