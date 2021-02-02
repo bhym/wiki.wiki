@@ -23,11 +23,6 @@ Always try multiple methods to visualize data
 
 [1] In the latter case, data will be standardized to zero mean and unit variance (subtracting the mean and dividing by the sd)
 
-##### IN R
-
-[2] Two methods without missing values:
-* eigen - `princomp` - spectral (or eigen) decomposition (R-mode examines cov and cor between variabs)
-* svd   - `prcomp`  - singular value      decomposition (Q-mode examines cov and cor between samples) - PREFERRED
 
 [3] uses an orthogonal transformation to convert a set of observations of possibly correlated variables into a set of values of linearly uncorrelated variables
 
@@ -42,6 +37,12 @@ Always try multiple methods to visualize data
 [1] In PCA, axes are created such that the perpendicular distance from each object to the ordination axes is minimized.
 
 [1] Thus, in some sense, the line is as close to all of the data as possible. Equivalently, the line goes through the maximum variation in the data.
+
+##### IN R
+
+[2] Two methods without missing values:
+* eigen - `princomp` - spectral (or eigen) decomposition (R-mode examines cov and cor between variabs)
+* svd   - `prcomp`  - singular value      decomposition (Q-mode examines cov and cor between samples) - PREFERRED
 
 #### AXES
 `axes == principal components == new variables`
@@ -87,6 +88,9 @@ species == variables
 [1] This is caused by the very strong curvilinearity of  variables distributions along gradients.
 
 [1] Since variable response curves are typically very strongly curvilinear, horseshoe effects are common.
+
+
+[Should one remove highly correlated variables before doing PCA?](https://stats.stackexchange.com/questions/50537/should-one-remove-highly-correlated-variables-before-doing-pca)
 
 #### REFS
 [[1]](http://ordination.okstate.edu/PCA.htm)
