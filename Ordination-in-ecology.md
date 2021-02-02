@@ -94,7 +94,7 @@ species == variables
 
 #### REFS
 [[1]](http://ordination.okstate.edu/PCA.htm)
-[[2]](https://www.ime.usp.br/~pavan/pdf/MAE0330-PCA-R-2013)
+[[2]](http://web.archive.org/web/20160603053302/https://www.ime.usp.br/~pavan/pdf/MAE0330-PCA-R-2013)
 [[3]](https://en.wikipedia.org/wiki/Principal_component_analysis)
 
 ### ordisurf
