@@ -1,4 +1,4 @@
-Ref: [[2]](https://www.ime.usp.br/~pavan/pdf/MAE0330-PCA-R-2013)
+Ref: [[2]](hhttp://web.archive.org/web/20160603053302/https://www.ime.usp.br/~pavan/pdf/MAE0330-PCA-R-2013)
 
 ### SPECTRAL DECOMPOSITION
 ```r  
