@@ -71,7 +71,7 @@ Always try multiple methods to visualize data
 
 
 #### PCA IS EXTREMELY USEFUL 
-[1] when we expect species to be linearly (or even monotonically related to each other)
+[1] when we expect species to be linearly (or even monotonically) related to each other
 
 [2] when the variables within the data set are highly correlated 
 
