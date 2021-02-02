@@ -1,4 +1,97 @@
 Always try multiple methods to visualize data
+### PCA (Principal Component Analysis)
+[1] ordination technique which involves an eigenanalysis of the correlation matrix or the covariance matrix.
+
+[2] multivariate procedure aimed at reducing the dimensionality of multivariate data while accounting for as much of the variation in the original ds as possible
+
+#### ASSUMPTIONS
+[2] assumes multivariate normality, but not very strictly. NOT IMPORTANT IF EXPLORATORY, BUT 
+
+#### EIGENVALUE
+[1] Let A be a p by p matrix and w a p-element vector.
+
+[1] If it is true that Aw = l w for some scalar l , then w is an eigenvector of A and l is the corresponding eigenvalue.
+
+[1] For a square matrix, there are as many eigenvectors and eigenvalues as there are rows and columns in the matrix.
+
+[1] Eigenvalues have a meaning: variance explained (and sqrt(eigenvalues) is standard deviation).
+
+#### TYPES
+[1] If performed on a covariance matrix, the sum of the eigenvalues will equal the sum of the variances of all variables.
+
+[1] If performed on a correlation matrix, the sum of the eigenvalues will equal the number of variables.
+
+[1] In the latter case, data will be standardized to zero mean and unit variance (subtracting the mean and dividing by the sd)
+
+##### IN R
+
+[2] Two methods without missing values:
+* eigen - `princomp` - spectral (or eigen) decomposition (R-mode examines cov and cor between variabs)
+* svd   - `prcomp`  - singular value      decomposition (Q-mode examines cov and cor between samples) - PREFERRED
+
+[3] uses an orthogonal transformation to convert a set of observations of possibly correlated variables into a set of values of linearly uncorrelated variables
+
+[4] find a small number of linear combinations of correlated parameters to describe most of the variation in the dataset with a small number of new uncorrelated parameters
+
+[1] it takes your cloud of data points, and rotates it such that the maximum varaibility is visible.
+
+[1] ANother way of saying this is that identifies your most important gradients
+
+[1] PCA is a "rigid rotation" of the data matrix: it does not change the positions of points relative to each other; it just changes the coordinate systems.
+
+[1] In PCA, axes are created such that the perpendicular distance from each object to the ordination axes is minimized.
+
+[1] Thus, in some sense, the line is as close to all of the data as possible. Equivalently, the line goes through the maximum variation in the data.
+
+#### AXES
+`axes == principal components == new variables`
+
+`loading == weight == eigenvector`
+
+[3] min(n-1,p) principal components, where n is number of observations and p is the number of variables
+
+[1] linear combinations of variables.
+
+[2] uncorrelated with each other
+
+[2] ordered according to the amount of variation of the original variables they explain
+
+[1] The first axis will, ideally, represent the dominant gradient, and will have the highest variance possible
+
+[1] The second axis will be orthogonal to the first, and will explain some of the residual variation.
+
+[1] The third will be orthogonal to the first and second components, and so on.
+
+[1] How to determine how many axes are worth interpreting?
+[1] We look at the eigenvalues, that represent the explained variance of the set.
+
+[1] How do we know which variables contribute to which axes?
+[1] We look at the "loadings"
+
+
+#### PCA IS EXTREMELY USEFUL 
+[1] when we expect species to be linearly (or even monotonically related to each other)
+
+[2] when the variables within the data set are highly correlated 
+
+[2] when there is a higher than normal ratio of explanatory variables to the number of observations
+
+
+#### ISSUES
+unimodal == very strongly curvilinear
+
+species == variables
+
+[1] PCA has a serious problem: the horseshoe effect.
+
+[1] This is caused by the very strong curvilinearity of  variables distributions along gradients.
+
+[1] Since variable response curves are typically very strongly curvilinear, horseshoe effects are common.
+
+#### REFS
+[[1]](http://ordination.okstate.edu/PCA.htm)
+[[2]](https://www.ime.usp.br/~pavan/pdf/MAE0330-PCA-R-2013)
+[[3]](https://en.wikipedia.org/wiki/Principal_component_analysis)
 
 ### ordisurf
 
