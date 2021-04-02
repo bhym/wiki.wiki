@@ -1,0 +1,199 @@
+# Dependencies 
+
+ Tidymodels loads dplyr and ggplot2
+```
+library(tidymodels)
+```
+
+# Prepare test and training
+
+build with training -> choose/evaluate with validation (eventually choose with testing)
+
+This generate a rsplit object
+```
+  data_split <- data %>%
+    initial_split(prop = , #this is the fraction that will be used for training
+                  strata = var #this si the variabile you want to "predict"
+                 )
+  
+  data_train <- training(data_split) #build training
+  data_test <- testing(data_split) #build testing
+```
+
+Above, we trained once and evaluated once, by splitting the data in two
+
+If your dataset is big enough, you can perform a train + validation + test split, and rely on the validation instead of splitting data.
+
+```
+data_val <- validation_split(data_train, strata = etc) #you do this on TRAINING split
+```
+
+# Resampling
+
+With resampling --- eg by bootstrap --- you create multiple simulated data sets, and fit a model on each.
+Then, you evaluate each model using the data not included in bootstrap resamples.
+
+Resampling help you to learn which model is best without relying only on training as whole (too much optimistic) or on testing (that you can spend only ONCE)
+
+## Bootstrap
+
+Create bootstrap resamples; essentially this is sample with substitution (i.e. it is possible to take the same value twice)
+```
+car_boot <- bootstraps(data_train) # Defaults to 25 bootstraps -- do this with training data
+```
+
+## Cross-validation
+
+Cross-validation means taking training set and randomly dividing it up evenly into subsets alled "folds".
+You use one fold for validation and the rest for training, then change the fold used for validation until all folds were used once for validation; then you take the mean.
+
+```
+vfold_cv(data_train, v = 10) # Ths make ten folds (v = 10)
+vfold_cv(data_train, v = 10, repeats = 5) # This adds five repeats (five different random partitionings into 10 subsets)
+```
+
+# Recipes
+
+In tidymodels recipes are used to preprocess data. You call the recipe and then the additional steps
+
+* prep applies the recipe on training
+* juice extract the transformed training data from the recipe
+* bake extract the transformed testing data from the recipe
+```
+  my_recipe <- recipe(formula, data = data) %>%   #define a recipe (usually on training)
+    step_normalize(all_predictors())              # This normalise all predictors
+    step_pca(all_predictors(), num_comp = tune()) # This launch a pca choosing the best number of predictors (num_comp = tune())
+    step_downsample(factor)                       # This is a downsample example (i.e. downsample to have sets with minimum size)
+    step_upsample(factor)                         # This is a upsample example (i.e. downsample to have sets with maximum size)
+    step_corr()                                   # removes variables that have large absolute correlations with other variables
+    step_center()
+    step_scale()
+    step_rm()                                     # removes unnecessary variables
+```
+
+# Models
+
+After data split and preprocessing, we build a model tanking advantage of the parsnip package.
+
+[This](https://www.tidymodels.org/find/parsnip/) is a wrapper around many ML algorithms ; you can tune hyperparameters using parname = tune() within the model definition
+```
+  my_mod <- rand_forest()              %>% # define model type, here you set model options
+            set_mode("regression")     %>% # set model mode
+            set_engine("randomForest") %>% # set model engine
+            fit(formula,                   # produce formula (NEED TO BE THE SAME OF RECIPE FORMULA)
+                data = data)               # specify dataset (usually on train)
+    # Other model algorithm
+            logistic_reg()
+            decision_tree()
+    # Other modes
+            set_mode("classification")
+    #Other model engines
+            set_engine("glm")          # generalised linear model (logistic reg)
+            set_engine("rpart")        # decision tree
+            set_engine("ranger")       # random forest
+```
+
+All the different components (recipes, models) can be joined in a workflow()
+
+The workflow will hold an empty spot for aNy component you do not add to the wf
+```
+my_wf <- workflow() %>%
+  add_recipe(my_recipe) %>%
+  add_model(my_model) %>%
+  fit(data = my_train)
+```
+
+
+# Predictions
+You can use predict() over you model, so you have a tibble that you can easily combine with other stuff
+
+Example diagnostic: RMSE (same units as data, lowe is better)
+Here you can evaulate performance using gain, ROC, and so on
+```
+  my_mod %>%
+    predict(data) %>%   # usually on test
+    bind_cols(data) %>% # usually on test
+    #You can add metrics() to evaluate model performance
+    # It will automatically choose the appropriate metrics
+    metrics(truth = var, #truth is the column you want to estimate (that is the predictor in the formula and initial split)
+            estimate = .pred_rf) #estimate is the column generated by predict
+                     
+  my_mod %>%
+    predict(data, type = "prob") %>%   # usually on test, "prob" obtain probability for each possible classification value
+    bind_cols(data) %>%
+    gain_curve(Species, .pred_setosa:.pred_virginica) %>% #gain curve diagnostic
+   #roc_curve(Species, .pred_setosa:.pred_virginica) %>% # ROC curve diagnostic
+```
+
+For classification, you can join data and prediction object to produce more metrics:
+```
+  my_mod %>%
+    predict(data, type = "prob") %>%                      # this obtains p for each classification value
+    bind_cols(predict(my_mod, data)) %>%                  # this obtains predicted values
+    bind_cols(select(data, var)) %>%                       # this select just the observed result
+    metrics(var, column1:columnn, estimate = .pred_class) # this will vary
+```
+
+
+# Extras 
+When you use tune, you have to choose which value for the tuning parameters to try
+
+One option is to set up a grid
+```
+grid_regular(par1(),       # the syntax is parameter(), you can put values within ()
+             par2(),
+             ...,
+             levels = n)   #we want n lavels for each parameter here
+```
+
+Then you can use
+```
+tree_res <- tune_grid(
+    tree_wf,   #the workflow where tune() is used
+    resamples = sisters_val,  #the validation object
+    grid = tree_grida   #the parameter grid
+)
+```
+
+### Evaluate the models with bootstrap resampling
+```
+rf_res <- rf_mod %>% #this can be either a model or a workflow
+  fit_resamples(#fit a model on each bootstrap resample
+    log(mpg) ~ ., # the model, as usual
+    resamples = car_boot,     #here you give the bootstrap or cv object
+    metrics = metric_set(roc_auc, sens, spec),  #here you specify the metrics you want to compute
+    control = control_resamples(save_pred = T) #this tells fit_resamples to save predictions!
+)
+```
+
+This is for visualizing neatly the metrics
+```
+collect_metrics(glm_res)
+```
+
+### Create new columns with predictions on test data, using predict()
+```
+result <- car_test %>%
+mutate(mpg = log(mpg)) %>%
+  bind_cols(predict(fit_rf, car_test) %>%
+              rename(.pred_rf = pred))
+```
+
+A nice way to compare obs and fit is to display the relationship between the two as a scatter
+This is how you take predictions out of your result (random forest, classif)
+```
+results <- collect_predictions(rf_res)
+```
+
+### Classification models can be evaluated using a confusion matrix.
+```
+results %>%
+  conf_mat(truth = remote, estimate = .pred_tree)
+```
+
+If you want to measure the accuracy, you can use these functions
+```
+accuracy(results, truth = remote, estimate = .pred_glm)
+ppv(results,      truth = remote, estimate = .pred_glm)
+npv(results,      truth = remote, estimate = .pred_glm)
+```
