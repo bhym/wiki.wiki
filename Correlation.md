@@ -14,14 +14,14 @@ To overcome the problem of covariance being dependent on the measurement scale, 
 * multiplying both variables  by a constant does not change _r_
 * multiplying one variable by a negative number change the sign of _r_
 
-* See also [this](relationship-between-r-and-ρ)
+* See also [this](#relationship-between-r-and-ρ)
 
 # __Spearman's Rank correlation coefficient__ (_ρ_) 
 
 * "Cannot compute exact p-value with ties" error means that you have same-rank within one of the two vectors, that is:
  `TIES <- (min(length(unique(x)), length(unique(y))) < n)`. In this case, it is not possible to compute the significance with the AS 89 algorithm, and an asymptotic t approximation is calculated instead. You can also try with [permutation tests](https://stats.stackexchange.com/questions/50015/spearman-correlation-in-the-presence-of-many-ties-how-to-spot-a-problem)
 
-* See also [this](relationship-between-r-and-ρ)
+* See also [this](#relationship-between-r-and-ρ)
 
 # __Relationship between__ (_r_) __and__ (_ρ_) 
 
