@@ -12,3 +12,10 @@ trait-associated SNPS have been found to be enriched for expression quantitative
 
 ODDS ratio in GWAS case-control setup:
  odds of pathology and mutation (case) vs odds of pathology and NOT mutation (control)
+
+T/case T/ control A B
+C/case C/control X Y
+
+(A/B)/(X/Y)
+
+classical 5E-8
