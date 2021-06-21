@@ -30,3 +30,5 @@
 * **because of** adverb, after verb
  
 ***
+
+Historically, data is the plural of datum and was expressed as '_data **were** collected_'. However, due to hyper-correctness this has evolved over time to data being considered and expressed as a singular, i.e. '_data **was** collected_'. The oxford dictionary suggests either use, for historical or recent correctness.
