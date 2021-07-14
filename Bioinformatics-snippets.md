@@ -1,0 +1,1 @@
+* The X chromosome is about three times larger than the Y chromosome, containing about 900 genes, while the Y chromosome has about 55 genes.
