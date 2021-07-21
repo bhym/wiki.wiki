@@ -8,6 +8,8 @@
 
 * **limit** (eternal imposition, measurable) vs **limitation** (incapability to achieve due to a limit, abstract)
 
+* **relation** (the way things are connected) vs **relationship** (the connection itself).
+
 * **Dr** gets a full stop if American, no full stop otherwise. The same for all abbreviations which include the first and last letters of a single word. In Italian, the full stop is mandatory!
 
 ***
