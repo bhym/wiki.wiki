@@ -9,6 +9,3 @@ Total terrestrial and oceanic net primary production are each ~50–55 Pg yr−1
 * benthic algae (~0.32 Pg yr−1; [Gattuso et al. 2006](https://doi.org/10.5194/bg-3-489-2006))
 * marine macrophytes (~1 Pg yr−1; [Smith 1981](https://doi.org/10.1126/science.211.4484.838 ))
 * chemo(litho)autotrophs (~0.4 and ~0.37 Pg yr−1 in the water column and sediments, respectively; [Middelburg 2011](https://doi.org/10.1029/2011GL049725)).
-
-
-pippo e topolino sono andati al mercato
