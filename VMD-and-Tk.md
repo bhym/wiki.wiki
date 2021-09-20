@@ -20,4 +20,13 @@ close $file
 ### Delete molecule `mol delete molid`
 ### Create a selection  set selname [atomselect molid selector] (the name persist, you can refer to $selname)
 ### Delete selection `$sel delete` (Once you are done with a selection, it is always a good idea to delete it to save memory)
+### count `$sel num`
+### source a script `source filename`
 
+### Interesting selections
+`water and within 3 of protein `
+`name CA`  selects alpha-carbon of all residues. useful if you want to count residues, for example.
+
+### Surviving notes
+When changing color with ColorID, you must specify the id in the string!
+mol modcolor 0 0 "ColorID" returns an error!
