@@ -44,3 +44,23 @@ mol modcolor 0 0 "ColorID" returns an error!
 
 ## Abount MultiSeq
 The QH value is a metric for structural homology. It is an adaptation of the Q value that measures structural conservation (Eastwood et al., 2001). Q=1 implies that structures are identical. When Q has a low score (0.1–0.3), structures are not aligned well, i.e., only a small fraction of Cα atoms superimpose. Along with RMSD and Percent Identity, these numbers tell you that the 1fqy and 1rc2 structures are pretty well aligned. You can repeat the previous step to compare the alignment of other molecules. To unselect a highlighted molecule, Ctrl-click on it again (or command-click on a Mac).
+
+### Calculate RMSF
+```
+set outfile [open savefile.dat w]
+set ref [atomselect 0 "protein"]
+set sel [atomselect top "protein"]
+for { set f 0 } { $f < [molinfo top get numframes] } { incr f } {
+$sel frame $f
+$sel move [measure fit $sel $ref]
+}
+$sel delete
+$ref delete
+set sel [atomselect top "name CA"]
+set val [measure rmsf $sel]
+for {set i 0} {$i < [llength $val]} { incr i} {
+    puts $outfile [lindex $val $i]
+}
+$sel delete
+close $outfile
+```
