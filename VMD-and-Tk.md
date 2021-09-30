@@ -26,6 +26,7 @@ close $file
 
 ### Interesting selections
 `water and within 3 of protein `
+
 `name CA`  selects alpha-carbon of all residues. useful if you want to count residues, for example.
 
 ### Interesting scripts
@@ -47,6 +48,34 @@ The QH value is a metric for structural homology. It is an adaptation of the Q v
 
 ## Secondary structure
 VMD uses the program [STRIDE](https://onlinelibrary.wiley.com/doi/abs/10.1002/prot.340230412) (Frishman and Argos, 1995) to compute the secondary structure according to a heuristic algorithm.
+
+###  Load all pdbs  within a directory as new molecules
+(Only working in the tk console)
+```
+set pdblist [glob $files]
+
+foreach pdb $pdblist {
+       mol new $pdb
+     }
+```
+
+### My default visualization for trajectories
+```
+for {set a 0} {$a <= 6} {incr a} {
+  mol modselect 0 $a "protein"
+  mol modstyle  0 $a "NewCartoon"
+  mol modcolor  0 $a "ColorID 0"
+}
+```
+
+### Molecule length
+```
+for {set a 0} {$a <= 5} {incr a} {
+  set cas [atomselect $a "name CA"]
+  put [$cas num]
+}
+```
+
 ### Calculate RMSF
 ```
 set outfile [open savefile.dat w]
