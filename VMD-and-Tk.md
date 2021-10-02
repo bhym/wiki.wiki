@@ -18,7 +18,7 @@ close $file
 ### Load molecule `mol new path`
 ### Only show protein `mol modselect 0 molid protein` (the first zero is the first visualization)
 ### Delete molecule `mol delete molid`
-### Create a selection  set selname [atomselect molid selector] (the name persist, you can refer to $selname)
+### Create a selection  `set selname [atomselect molid selector]` (the name persist, you can refer to $selname)
 ### Delete selection `$sel delete` (Once you are done with a selection, it is always a good idea to delete it to save memory)
 ### count `$sel num`
 ### source a script `source filename`
@@ -26,7 +26,7 @@ close $file
 
 ### Interesting selections
 `water and within 3 of protein `
-
+`backbone` select the protein backbone (i.e. all peptide bonds C-N-CA-C-N, where C is the carboxyl carbon)
 `name CA`  selects alpha-carbon of all residues. useful if you want to count residues, for example.
 
 ### Interesting scripts
@@ -39,9 +39,14 @@ $sel0 move $M
 
 
 ### Surviving notes
-When changing color with ColorID, you must specify the id in the string!
 mol modcolor 0 0 "ColorID" returns an error!
+When changing color with ColorID, you must specify the id in the string!
 `=` reset the view
+CA only select atoms, for visualization you usually wants backbone
+H is the peptide bond (carboxil carbon )hydrogen (just H)
+H. are non-residue hydrogens (like H1 H2 and so frth)
+H.* are all hydrogens (peptide, non-residue, residue; H, H[0-9],H[A-Z][0-9]
+
 
 ## Abount MultiSeq
 The QH value is a metric for structural homology. It is an adaptation of the Q value that measures structural conservation (Eastwood et al., 2001). Q=1 implies that structures are identical. When Q has a low score (0.1–0.3), structures are not aligned well, i.e., only a small fraction of Cα atoms superimpose. Along with RMSD and Percent Identity, these numbers tell you that the 1fqy and 1rc2 structures are pretty well aligned. You can repeat the previous step to compare the alignment of other molecules. To unselect a highlighted molecule, Ctrl-click on it again (or command-click on a Mac).
