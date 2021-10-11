@@ -23,6 +23,7 @@ close $file
 ### count `$sel num`
 ### source a script `source filename`
 ###  measures the transformation matrix that best aligns the coordinates of selection1 with the coordinates of selection2 `measure fit selection1 selection2` 
+### write selection to file  `$sel writeprb name.pdb`
 
 ### Interesting selections
 `water and within 3 of protein `
