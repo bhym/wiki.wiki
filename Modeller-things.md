@@ -1,0 +1,3 @@
+W> No topology library in memory or assigning a BLK residue.
+
+This is just warning you that you didn't read in the CHARMM topology library (env.libs.topology.read('${LIB}/top_heav.lib')). Without this, Modeller cannot map PDB atom names (such as CB) to CHARMM atom types (such as CT2) so it has to guess (it just matches the first letter, C). It needs to get the CHARMM atom type to determine the atomic radius, and it needs the radius in order to calculate the solvent accessible surface area, which is one of the properties that align2d() uses. For standard amino acids, Modeller's guess is almost always correct, and the radius doesn't dramatically affect the alignment, so you can probably ignore these warnings. 
