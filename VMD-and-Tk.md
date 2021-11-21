@@ -40,13 +40,13 @@ $sel0 move $M
 
 
 ### Surviving notes
-mol modcolor 0 0 "ColorID" returns an error!
+* mol modcolor 0 0 "ColorID" returns an error!
 When changing color with ColorID, you must specify the id in the string!
-`=` reset the view
-CA only select atoms, for visualization you usually wants backbone
-H is the peptide bond (carboxil carbon )hydrogen (just H)
-H. are non-residue hydrogens (like H1 H2 and so frth)
-H.* are all hydrogens (peptide, non-residue, residue; H, H[0-9],H[A-Z][0-9]
+* `=` reset the view
+* CA only select atoms, for visualization you usually wants backbone
+* H is the peptide bond (carboxil carbon )hydrogen (just H)
+* H. are non-residue hydrogens (like H1 H2 and so frth)
+* H.* are all hydrogens (peptide, non-residue, residue; H, H[0-9],H[A-Z][0-9]
 
 
 ## Abount MultiSeq
