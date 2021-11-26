@@ -1,0 +1,43 @@
+# Build a box around something
+
+First find the center of mass of the something:
+```
+measure center $thing
+```
+
+then create a cube.cmm file
+```
+<marker_set name="cube">
+<marker id="1" x="x-" y="y-" z="z-" radius="0.1"/>
+<marker id="2" x="x+" y="y-" z="z-" radius="0.1"/>
+<marker id="3" x="x-" y="y+" z="z-" radius="0.1"/>
+<marker id="4" x="x+" y="y+" z="z-" radius="0.1"/>
+<marker id="5" x="x-" y="y-" z="z+" radius="0.1"/>
+<marker id="6" x="x+" y="y-" z="z+" radius="0.1"/>
+<marker id="7" x="x-" y="y+" z="z+" radius="0.1"/>
+<marker id="8" x="x+" y="y+" z="z+" radius="0.1"/>
+<link id1="1" id2="2" radius="0.1"/>
+<link id1="2" id2="4" radius="0.1"/>
+<link id1="4" id2="3" radius="0.1"/>
+<link id1="3" id2="1" radius="0.1"/>
+<link id1="5" id2="6" radius="0.1"/>
+<link id1="6" id2="8" radius="0.1"/>
+<link id1="8" id2="7" radius="0.1"/>
+<link id1="7" id2="5" radius="0.1"/>
+<link id1="1" id2="5" radius="0.1"/>
+<link id1="2" id2="6" radius="0.1"/>
+<link id1="3" id2="7" radius="0.1"/>
+<link id1="4" id2="8" radius="0.1"/>
+</marker_set>
+```
+
+with coordinates:
+```
+x- : (xcenter - x_size/2)
+x+ : (xcenter - x_size/2)
+y- : (ycenter - y_size/2)
+y+ : (ycenter - y_size/2)
+z- : (zcenter - z_size/2)
+z+ : (zcenter - z_size/2)
+
+```
