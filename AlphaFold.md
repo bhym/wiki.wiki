@@ -1,4 +1,5 @@
-
+interesting sources:
+[OpiG blog post](https://www.blopig.com/blog/2021/07/alphafold-2-is-here-whats-behind-the-structure-prediction-miracle/)
 two versions
 2018 (AlphaFOld)
 2020 (AlphaFold2)
