@@ -1,3 +1,7 @@
+### Main Source:
+
+https://www.nature.com/articles/s41586-021-03819-2
+
 ### interesting sources:
 * [OpiG blog post](https://www.blopig.com/blog/2021/07/alphafold-2-is-here-whats-behind-the-structure-prediction-miracle/)
 * [Technical notes by one of the Nature paper's reviewer](https://moalquraishi.wordpress.com/2021/07/25/the-alphafold2-method-paper-a-fount-of-good-ideas/#more-1384)
