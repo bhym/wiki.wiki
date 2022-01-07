@@ -25,18 +25,7 @@ THe original 2018 AF worked like this:
 AF18 build a multiple sequence alignment (MSA) of homologous protein sequences then extract summary statistics out of this alignment. This summarized information is then fed into a neural network to predict a “distogram”, a matrix of the probabilities of pairwise distances between all Cβ atoms.
 
 current standard:
-AF20 work with all raw sequences: at every step it takes the distogram previously predicted and uses it to choose the sequence to use to update the distogram. In this way it start outs building the local structure within individual protein diomains before branching out to more global features (e.g. relative orientation of two domains within a protein).  This way AF2 can use deeper MSA for intra-domain prediction and shallower ones for whole proteins (inter-domain) 
-
-ccompared multiple sequences and looked for aa pairs often ending up close together in folded structures
-uses this data to guess distance betwen aa pairs of unknown structures
-The new 2020 AF2  also takes into account physical and geometrical constraints that determine how a protein folds.
-
-Struggles to model individual structures in protein complexes, or groups,. whereby interaction with others proteins distort their shape.
-
-AF2 accuracy not high enough for a third of its prediction, and does not increase understanding of protein folding
-RMSD might be calculated only by comparing the positions of the alpha-Carbon atoms in the protein backbone – a reasonable way to estimate the accuracy of the overall fold of the protein. Or, it might be calculated over all the atomic positions, a much more rigorous test. 
-the method cannot yet reliably tackle predictions of proteins that are components of multi-protein complexes
-To do that, we want to be confident of atomic positions to within a margin of around 0.3 Å. AlphaFold 2’s best prediction has an RMSD for all atoms of 0.9 Å. Many of the predictions contributing to their average of 1.6 Å will have deviations in atomic positions even greater than that. 
+AF20 work with all raw sequences: at every step it takes the distogram previously predicted and uses it to choose the sequence to use to update the distogram. In this way it start outs building the local structure within individual protein domains before branching out to more global features (e.g. relative orientation of two domains within a protein). 
 
 
 Rosetta (David Baker, hgead of Institute for protein Design at the UoW)
