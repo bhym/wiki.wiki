@@ -17,13 +17,14 @@ pieces together local chunks first before fitting these into a whole
 Trained on sequence and structure on around 170K proteins taken from pdb (~5% of human proteome)
 So it is possibe AF is biased toward "easier" structures
 but CASP structures are quite different from known.
+
 THe original 2018 AF worked like this:
 1. a MSA (multiple sequence alignemt) that compares a protein's sequence with similar ones in database to reveal pairs of aa that do not lie next to each other in a chain but that tend to appear in dandem. This suggests that these trwo amino acids are lcated near each other in the folded protein.
 2. use the information from the MSA to train two NNs: one that predict the distance between the pair in the folded protein, and the other that predict the angles of the joi9nts between consecutive aa in the folded protein chain.
 3. creates a physically possbile folding arrangement using gradient descent, and refine the structure so it cape close to the first prediction.
+AF18 build a multiple sequence alignment (MSA) of homologous protein sequences then extract summary statistics out of this alignment. This summarized information is then fed into a neural network to predict a “distogram”, a matrix of the probabilities of pairwise distances between all Cβ atoms.
 
 current standard:
-AF18 build a multiple sequence alignment (MSA) of homologous protein sequences then extract summary statistics out of this alignment. This summarized information is then fed into a neural network to predict a “distogram”, a matrix of the probabilities of pairwise distances between all Cβ atoms.
 AF20 work with all raw sequences: at every step it takes the distogram previously predicted and uses it to choose the sequence to use to update the distogram. In this way it start outs building the local structure within individual protein diomains before branching out to more global features (e.g. relative orientation of two domains within a protein).  This way AF2 can use deeper MSA for intra-domain prediction and shallower ones for whole proteins (inter-domain) 
 
 ccompared multiple sequences and looked for aa pairs often ending up close together in folded structures
