@@ -5,7 +5,7 @@
 ### interesting sources:
 * [OpiG blog post (2021-07)](https://www.blopig.com/blog/2021/07/alphafold-2-is-here-whats-behind-the-structure-prediction-miracle/)
 * [Technical notes by one of the Nature paper's reviewer (2021-07-25)](https://moalquraishi.wordpress.com/2021/07/25/the-alphafold2-method-paper-a-fount-of-good-ideas/#more-1384)
-* [EMBL webinar (2021-09-08] (https://youtu.be/UqeQfRDA8Yk)
+* [EMBL webinar (2021-09-08](https://youtu.be/UqeQfRDA8Yk)
 
 
 two versions
