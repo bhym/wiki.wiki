@@ -6,7 +6,8 @@
 * [OpiG blog post](https://www.blopig.com/blog/2021/07/alphafold-2-is-here-whats-behind-the-structure-prediction-miracle/)  (2021-07)
 * [Technical notes by one of the Nature paper's reviewer](https://moalquraishi.wordpress.com/2021/07/25/the-alphafold2-method-paper-a-fount-of-good-ideas/#more-1384) (2021-07-25)
 * [EMBL webinar](https://youtu.be/UqeQfRDA8Yk)  (2021-09-08)
-
+* [Kendrew lecture (pt1 --- Hassabis)](https://www.youtube.com/watch?v=sm-VkgVX-2o) (2021-10-20)
+* [Kendrew lecture (pt2 --- Jumper)](https://www.youtube.com/watch?v=jTO6odQNp90) (2021-10-20)
 
 two versions
 2018 (AlphaFOld)
