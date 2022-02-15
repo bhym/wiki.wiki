@@ -1,3 +1,6 @@
+### Interesting links:
+[Foldseek](https://search.foldseek.com/search) 
+[Aggregated Views of Proteins](https://www.ebi.ac.uk/pdbe/pdbe-kb/proteins/P06766/structures)
 ### Main Source:
 
 [Nature paper](https://www.nature.com/articles/s41586-021-03819-2)  (2021-07-15)
