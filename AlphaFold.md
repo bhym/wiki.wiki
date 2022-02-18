@@ -11,8 +11,8 @@
 * [EMBL webinar](https://youtu.be/UqeQfRDA8Yk)  (2021-09-08)
 * [Kendrew lecture (pt1 --- Hassabis)](https://www.youtube.com/watch?v=sm-VkgVX-2o) (2021-10-20)
 * [Kendrew lecture (pt2 --- Jumper)](https://www.youtube.com/watch?v=jTO6odQNp90) (2021-10-20)
-* [sokrypton youtu] (https://www.youtube.com/watch?v=Rfw7thgGTwI) (2021-08-06)
-* [sokrypton slides] (https://docs.google.com/presentation/d/1mnffk23ev2QMDzGZ5w1skXEadTe54l8-Uei6ACce8eI) (2021-08-06)
+* [sokrypton youtu](https://www.youtube.com/watch?v=Rfw7thgGTwI) (2021-08-06)
+* [sokrypton slides](https://docs.google.com/presentation/d/1mnffk23ev2QMDzGZ5w1skXEadTe54l8-Uei6ACce8eI) (2021-08-06)
 
 two versions
 2018 (AlphaFOld)
