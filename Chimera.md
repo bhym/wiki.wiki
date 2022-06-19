@@ -1,3 +1,11 @@
+# Display hydrophobicity range
+
+```
+rangecolor kdHydrophobicity min dodger blue 0 white max orange red 
+```
+see [this](https://www.rbvi.ucsf.edu/chimerax/docs/user/formats/kdHydrophobicity.defattr) for reference
+
+
 # Build a box around something
 
 First find the center of mass of the something:
