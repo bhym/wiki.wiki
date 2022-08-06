@@ -1,3 +1,7 @@
+“You are not Proust. Do not write long sentences. If they come into your head, write them, but then break them down. Do not be afraid to repeat the subject twice, and stay away from too many pronouns and subordinate clauses.”
+
+                                                                                           Umberto Eco, How to Write a Thesis, p. 147
+
 # On style
 
 * Dashes should emphasize the clauses you consider most important --without using bold or italics-- and not only for defining terms;
