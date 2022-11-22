@@ -49,3 +49,7 @@ z- : (zcenter - z_size/2)
 z+ : (zcenter - z_size/2)
 
 ```
+
+# Chimera X
+
+ribbon ::seq_rmsd<=18 #show only residues(::) whose rmsd is equal to or lower than 18 A
