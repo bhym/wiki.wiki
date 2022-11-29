@@ -21,7 +21,7 @@ they are interpretation of another objects (transcripts)
 translation objects are telling us for transcirpts where we have coding sequences and UTR 
 
 REST stands for representational state transfer. It describes how one system can communicate state with another
-respect the AIR principles!
+respect the FAIR principles!
 
 send a command with datayouwant (datayouwant is endpoint)
 send a message back with data in structured computer readable format
