@@ -4,7 +4,7 @@
 ```
 ribbon ::seq_rmsd<=18 #show only residues(::) whose rmsd is equal to or lower than 18 A
 sel zone #1:1403 5; sel up; disp sel $select only atoms whose dicance from res 1403 of model 1 is lower than 5, then select the residues these atoms belong to, and finally display the residues themselves.
-
+color byattribute seq_rmsd  #1 palette blue:red:yellow
 sel #1 & ribbon #select all #1 ribbons
 ```
 
