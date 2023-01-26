@@ -1,5 +1,7 @@
 * **Anthropic** (pertaining to mankind or humans) vs **Anthropogenic** (having its origin in the influence of human activity of nature)
 
+* **advance** (individual and tangible improvements) vs **advancement** (the overall process of improvement). 
+
 * **Assembly** (a set of pieces that work together in unison as a mechanism or device) vs. **Assemblage** (a collection of things which have been gathered together or assembled)
 
 * **Economic** (related to trade, industry or money) vs **Economical** (not using a lot of money)
