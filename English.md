@@ -42,3 +42,5 @@ Historically, data is the plural of datum and was expressed as '_data **were** c
 ***
 
 **which** (for non-restrictive clauses) vs **that** (for restrictive clauses)
+
+[Using whose for inanimate things](https://www.merriam-webster.com/words-at-play/whose-used-for-inanimate-objects)
