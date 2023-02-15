@@ -6,7 +6,14 @@ ribbon ::seq_rmsd<=18 #show only residues(::) whose rmsd is equal to or lower th
 sel zone #1:1403 5; sel up; disp sel #select only atoms whose dicance from res 1403 of model 1 is lower than 5, then select the residues these atoms belong to, and finally display the residues themselves.
 color byattribute seq_rmsd  #1 palette blue:red:yellow
 sel #1 & ribbon #select all #1 ribbons
-contacts /A@C* restrict :LIG@C* distance 3.8 reveal true name vdW   #show all contacts between carbons on chain a (/A@C*) and ligand carbonds (:BTN@C*) at a distance of 3.8 angstroms (i.e. vdW, that ranges between 2 and 4)
+contacts /A@C* restrict :LIG@C* distance 3.8 reveal true name vdW   #show all contacts between carbons on chain a (/A@C*) and ligand (LIG) carbonds (:BTN@C*) at a distance of 3.8 angstroms (i.e. vdW, that ranges between 2 and 4)
+contacts :MET restrict #1@N*,O* distance 3.5 reveal true name metalbonds color gold #show all contacts between the metal (MET) and any nitrogen or oxigen atom of model #1 at a distance of 3.5 Angstrom (distance in [3,4] is good)
+
+Most co-factors bind allosterically and do not interact with the ligand, so we can usually delete
+them. Common co-factors and additives include cations (sodium and calcium most commonly),
+anions (usually chloride), sugars, ADP, ATP, orotic acid, steroids, NAD, NADP, FAD, SAH, SAM and
+vitamins. It’s pretty common for proteins to have multiple co-factors around.
+
 ```
 
 # Display hydrophobicity range
