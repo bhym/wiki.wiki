@@ -14,6 +14,7 @@ them. Common co-factors and additives include cations (sodium and calcium most c
 anions (usually chloride), sugars, ADP, ATP, orotic acid, steroids, NAD, NADP, FAD, SAH, SAM and
 vitamins. It’s pretty common for proteins to have multiple co-factors around.
 
+action -> set pivot for fixing the f****ing visualiation issues
 ```
 
 # Display hydrophobicity range
