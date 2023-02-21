@@ -8,6 +8,8 @@ color byattribute seq_rmsd  #1 palette blue:red:yellow
 sel #1 & ribbon #select all #1 ribbons
 contacts /A@C* restrict :LIG@C* distance 3.8 reveal true name vdW   #show all contacts between carbons on chain a (/A@C*) and ligand (LIG) carbonds (:BTN@C*) at a distance of 3.8 angstroms (i.e. vdW, that ranges between 2 and 4)
 contacts :MET restrict #1@N*,O* distance 3.5 reveal true name metalbonds color gold #show all contacts between the metal (MET) and any nitrogen or oxigen atom of model #1 at a distance of 3.5 Angstrom (distance in [3,4] is good)
+contacts :CYS@S* restrict :CYS@S*  distance 3.8 reveal true name disB radius 1 dashes 0  color yellow
+
 
 Most co-factors bind allosterically and do not interact with the ligand, so we can usually delete
 them. Common co-factors and additives include cations (sodium and calcium most commonly),
