@@ -1,0 +1,5 @@
+##Win11
+
+win+alt+R
+will record audio outpu
+DO NOT RECORD INPUT IF YOU DO NOT NEED IT SINCE THIS WILL ADD TONS OF NOISE
