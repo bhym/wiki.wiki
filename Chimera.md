@@ -2,6 +2,12 @@
 # Chimera X
 
 ```
+alphafold contacts /C to /B distance 5.0 #when a json has been loaded, display the PAE for all atom pairs (/B./C) whose distance is 5.0A. lower is better, cold (blue) is better.
+sel :a-b  & backbone #select  backbone in the a-b range
+cartoon suppress false #prevent backbone suppression when displaying cartoons
+transparency sel N target c # makes the ribbon (target c) associated to selection(sel) N% transparent
+#in afold, plddt is encoded by bfactor. It is an atom property, so you need to do (@@bfactor)
+
 ribbon ::seq_rmsd<=18 #show only residues(::) whose rmsd is equal to or lower than 18 A
 sel zone #1:1403 5; sel up; disp sel #select only atoms whose dicance from res 1403 of model 1 is lower than 5, then select the residues these atoms belong to, and finally display the residues themselves.
 color byattribute seq_rmsd  #1 palette blue:red:yellow key TRUE #color model one based on rmsd from template; also add a key.
