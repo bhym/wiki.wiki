@@ -45,3 +45,9 @@ Aging, which is the most significant risk factor for many late-onset diseases, i
 **which** (for non-restrictive clauses) vs **that** (for restrictive clauses)
 
 [Using whose for inanimate things](https://www.merriam-webster.com/words-at-play/whose-used-for-inanimate-objects)
+
+***
+*integrate, integrate into, integrate with*
+When the verb integrate is used without a preposition, the intended meaning is generally to add new members, often of a racial or ethnic minority group, to an institution or society.
+
+*Integrate with* and *into* are interchangeable, but typically  *integrate with* when two groups are brought together, *integrate into* when a unit is becoming part of a larger entity.
