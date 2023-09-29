@@ -2,6 +2,7 @@
 # Chimera X
 
 ```
+bond :cys@sg reasonable true  #I think create bonds where bonds should be
 alphafold contacts /C to /B distance 5.0 #when a json has been loaded, display the PAE for all atom pairs (/B./C) whose distance is 5.0A. lower is better, cold (blue) is better.
 sel :a-b  & backbone #select  backbone in the a-b range
 cartoon suppress false #prevent backbone suppression when displaying cartoons
