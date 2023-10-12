@@ -176,3 +176,16 @@ CCA wants standardized data
 CCA is based on a double standardisation of sites and species and is known to give high weight to rare species: if you are not primarily interested by the indication of these speces, CCA is not interesting
 
 Before doing a CCA, the heterogeneity in community composition must be tested with a DCA
+
+## Mahalanobis distance
+
+The Mahalanobis distance is a statistical measure used to calculate the distance between a point and a set of points in a multidimensional space, taking into account correlations between different variables. Its main assumptions include:
+
+1. **Multivariate Normal Distribution**: The Mahalanobis distance assumes that the data follow a multivariate normal distribution, meaning that the variables involved are normally distributed in a multivariate context. 
+
+2. **Independence of Variables**: Another key assumption is that the variables involved are independent or, at least, linearly independent.
+
+3. **Constant Covariance**: The Mahalanobis distance assumes that variances and covariances between variables are constant across the entire variable space. 
+4. **Random Samples**: Analysis using the Mahalanobis distance assumes that the data are random samples, meaning that the points in your dataset are randomly drawn and represent a larger population.
+
+Mahalanobis distance is equivalent to the Euclidean distance on the PCA-transformed data (not just PCA-rotated!), where by "PCA-transformed" I mean (i) first rotated to become uncorrelated, and (ii) then scaled to become standardized. [ref](https://stats.stackexchange.com/questions/166525/is-mahalanobis-distance-equivalent-to-the-euclidean-one-on-the-pca-rotated-data)
