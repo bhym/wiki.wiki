@@ -1,3 +1,4 @@
+```
 #df is a one-column (continuous_var) df of observation
 
 df <- data.frame(continuous_var = rnorm(500, mean = 30, sd = 20))
@@ -20,3 +21,4 @@ df %>%
   scale_y_continuous(sec.axis = sec_axis(~ . * max_density_y / max_hist_bin,
                                          name = "density")) +
   labs(x = NULL, title = "Histogram & Density - 3")
+```
