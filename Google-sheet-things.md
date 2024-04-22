@@ -1,0 +1,1 @@
+`=EXACT(G2;I2)` gives you TRUE if G2 == I2 and false otherwise
