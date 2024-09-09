@@ -1,5 +1,5 @@
+To figure out roughly whether ChimeraX will be able to handle your trajectory, multiply 24 (bytes) x #atoms x #frames and compare that to the size of your computer's memory.  You could cut down on the total memory use by using the "step" argument of the open command to read only every Nth frame, but for some coordinate formats it will still temporarily read all frames, which could still be problematic if the trajectory is massive. (ML, Eric Pettersen)
 
-# Chimera X
 
 ```
 info residues sel  #This shows information on selected residues in the log
