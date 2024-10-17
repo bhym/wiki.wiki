@@ -1,3 +1,9 @@
+To display backbone only for selection and ribbon for the rest of the mode
+```
+sel :84-87,184-188
+disp sel & backbone;  ~ribbon sel
+```
+***
 This Python code will select the atoms directly bonded to the currently selected atom:
 ```
 from chimerax.atomic import selected_atoms
