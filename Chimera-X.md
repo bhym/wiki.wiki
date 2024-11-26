@@ -19,6 +19,10 @@ Most co-factors bind allosterically and do not interact with the ligand, so we c
 action -> set pivot for fixing the f****ing visualiation issues
 ***
 
+`@n,ca,c,o` backbone atoms
+
+`sel backbone & (aliphatic-primary-amine | @oxt) ; sel up` to select first and last residue of all chains
+
 `info residues sel` #This shows information on selected residues in the log
 
 `bond :cys@sg reasonable true` #I think create bonds where bonds should be
