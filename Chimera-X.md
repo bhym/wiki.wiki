@@ -1,3 +1,14 @@
+To embed a 3d scene in a web page
+```
+save scene.glb` #in chimera
+```
+Then in the html
+```
+  <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.1.1/model-viewer.min.js"></script>
+
+  <model-viewer alt="3D View of ChimeraX scene.glb file" src="scene.glb" style="width: 600px; height: 400px" shadow-intensity="1" camera-controls touch-action="pan-y"></model-viewer>
+```
+***
 To display backbone only for selection and ribbon for the rest of the mode
 ```
 sel :84-87,184-188
