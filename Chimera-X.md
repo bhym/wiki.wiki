@@ -8,6 +8,7 @@ Then in the html
 
   <model-viewer alt="3D View of ChimeraX scene.glb file" src="scene.glb" style="width: 600px; height: 400px" shadow-intensity="1" camera-controls touch-action="pan-y"></model-viewer>
 ```
+for more informations see [web page](https://www.rbvi.ucsf.edu/chimerax/data/gltf-viewer-may2023/)
 ***
 To display backbone only for selection and ribbon for the rest of the mode
 ```
