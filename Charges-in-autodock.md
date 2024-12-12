@@ -1,0 +1,7 @@
+In AutoDock4, the choice of atomic partial charges significantly influences the accuracy and specificity of docking predictions.
+
+* _Gasteiger charges_ are empirically derived charges that approximate the molecule's electrostatic potential. They are calculated using iterative procedures to estimate atomic electron densities and partial charges based on electronegativity equalization. Gasteiger charges are computationally inexpensive and suitable for a wide range of small molecules, including ligands. However, they are generally less detailed compared to charges derived from quantum mechanical methods.
+
+* _Kollman charges_, in contrast, are typically derived using quantum mechanical calculations within the AMBER force field framework. They are based on the molecular orbital electron density and take into account the specific chemical environment of the atoms, leading to greater physical accuracy. Kollman charges are most commonly used for macromolecules like proteins or nucleic acids, as they provide detailed charge distributions crucial for large biological systems.
+
+In general, Kollman charges are preferred for docking studies involving proteins and other large biomolecules because of their higher accuracy in representing electrostatic interactions. Gasteiger charges, while less precise, are often used for ligands and smaller molecules because they are easier and faster to calculate, making them a practical choice for initial or large-scale screening.
