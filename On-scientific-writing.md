@@ -92,7 +92,7 @@ Plan tables and figures in advances
 
 # RESULTS --  WHAT DID YOU FIND?
 * crystal clarity
-* only description, no interpretation
+* only description, no interpretation: in your results, prioritize what happened  before why it might be happening.
 * every result has a correspondence with a method in M&M
 * no repetition of every datum
 
