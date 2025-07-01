@@ -24,3 +24,23 @@ with open("selected_sequences.fasta", "w") as f:
         f.write(f">{model_name}_chain_{chain_id}\n{sequence}\n")
 ```
 
+Fill gaps in selection (i.e. add to the selection all the residues between selected, non connected residues)
+```
+from chimerax.atomic import selected_residues, all_atomic_structures
+sel_residues = set(selected_residues(session))
+for s in all_atomic_structures(session):
+	for c in s.chains:
+		first_sel = last_sel = None
+		for i, r in enumerate(c.residues):
+			if not r:
+				continue
+			if r in sel_residues:
+				if first_sel is None:
+					first_sel = last_sel = i
+				else:
+					last_sel = i
+		if first_sel is not None:
+			for r in c.residues[first_sel:last_sel+1]:
+				if r and r not in sel_residues:
+					r.atoms.selecteds = True
+```
